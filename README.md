@@ -29,11 +29,11 @@ The planner combines urgency, importance, difficulty, and estimated effort into 
 
 
 ## Team:
-Angel Batla
-Suwaid Shah
-Chhavi Gulati
-Palak Deori
-Arjav Jain
+- Angel Batla
+- Suwaid Shah
+- Chhavi Gulati
+- Palak Deori
+- Arjav Jain
 
 ## Run the Python planner
 
