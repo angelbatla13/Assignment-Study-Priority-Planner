@@ -33,5 +33,5 @@ Open a terminal in this folder and run:
 
 ```bash
 python pythonproject.py
-python -m pip install -r requirements.txt
+python -m pip install flask
 python webapp.py
