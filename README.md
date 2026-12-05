@@ -27,6 +27,14 @@ The planner combines urgency, importance, difficulty, and estimated effort into 
 - `static/` — browser styles and scripts
 - `tasks.csv` — CSV task storage for the Python planner
 
+
+## Team:
+Angel Batla
+Suwaid Shah
+Chhavi Gulati
+Palak Deori
+Arjav Jain
+
 ## Run the Python planner
 
 Open a terminal in this folder and run:
